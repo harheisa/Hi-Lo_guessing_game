@@ -37,13 +37,24 @@ The project consists of three Java classes:
    git clone https://github.com/harheisa/Hi-Lo_guessing_game
    cd your-repo-name
    ```
-2. Compile the Java source files:
+
+**Option 1: Using an IDE (Recommended)**
+
+2. Open the project folder in IntelliJ IDEA, Eclipse, or VS Code (the IDE will automatically recognize the `pom.xml` file).
+
+3. Run `HiLoGame.java`.
+
+**Option 2: Using the Command Line**
+
+2. Navigate to the Java source root folder:
    ```bash
-   javac HiLoGame.java Card.java Deck.java
+   cd your-repo-name/src/main/java
    ```
-3. Run the application:
+
+3. Compile and run the game using the package name:
    ```bash
-   java HiLoGame
+   javac com/example/hilogame/*.java
+   java com.example.hilogame.HiLoGame
    ```
 
 ## Future Improvements
